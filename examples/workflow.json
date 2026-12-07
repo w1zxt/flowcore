@@ -1,0 +1,29 @@
+{
+  "nodes": [
+    {
+      "id": "greeting",
+      "type": "constant",
+      "value": "Hello"
+    },
+    {
+      "id": "name",
+      "type": "constant",
+      "value": "FlowCore"
+    },
+    {
+      "id": "message",
+      "type": "concat",
+      "inputs": [
+        "greeting",
+        "name"
+      ]
+    },
+    {
+      "id": "output",
+      "type": "uppercase",
+      "inputs": [
+        "message"
+      ]
+    }
+  ]
+}
